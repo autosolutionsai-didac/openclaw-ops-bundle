@@ -1,0 +1,39 @@
+{
+  "name": "openclaw-ops-bundle",
+  "displayName": "OpenClaw Operations Bundle",
+  "version": "1.0.0",
+  "description": "Complete OpenClaw operations toolkit — master ops guide, release tracking, security hardening, channel management, and troubleshooting playbooks. Everything needed to run OpenClaw in production.",
+  "author": {
+    "name": "AutoSolutions.ai",
+    "url": "https://autosolutions.ai"
+  },
+  "license": "MIT",
+  "homepage": "https://github.com/autosolutionsai-didac/openclaw-ops-bundle",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/autosolutionsai-didac/openclaw-ops-bundle.git"
+  },
+  "keywords": [
+    "openclaw",
+    "operations",
+    "devops",
+    "sysadmin",
+    "gateway",
+    "security",
+    "troubleshooting",
+    "release-tracking"
+  ],
+  "engines": {
+    "clawhub": ">=0.9.0"
+  },
+  "openclaw": {
+    "extensions": {
+      "skills": [
+        "skills/openclaw-master-ops/SKILL.md",
+        "skills/openclaw-security-pro/SKILL.md",
+        "skills/openclaw-channel-ops/SKILL.md",
+        "skills/openclaw-release-tracker/SKILL.md"
+      ]
+    }
+  }
+}

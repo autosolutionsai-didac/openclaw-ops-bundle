@@ -1,0 +1,44 @@
+{
+  "name": "openclaw-ops-bundle",
+  "displayName": "OpenClaw Operations Bundle",
+  "version": "1.0.0",
+  "description": "Complete OpenClaw operations toolkit with 4 specialized skills",
+  "type": "bundle",
+  "author": "AutoSolutions.ai",
+  "license": "MIT",
+  "homepage": "https://github.com/autosolutionsai-didac/openclaw-ops-bundle",
+  "repository": "autosolutionsai-didac/openclaw-ops-bundle",
+  "bundle": {
+    "format": "skill-collection",
+    "skills": [
+      {
+        "name": "openclaw-master-ops",
+        "path": "skills/openclaw-master-ops/SKILL.md",
+        "description": "Definitive OpenClaw operations guide with release tracking"
+      },
+      {
+        "name": "openclaw-security-pro",
+        "path": "skills/openclaw-security-pro/SKILL.md",
+        "description": "Advanced security auditing and hardening"
+      },
+      {
+        "name": "openclaw-channel-ops",
+        "path": "skills/openclaw-channel-ops/SKILL.md",
+        "description": "Channel management and troubleshooting"
+      },
+      {
+        "name": "openclaw-release-tracker",
+        "path": "skills/openclaw-release-tracker/SKILL.md",
+        "description": "Automated release tracking and breaking change detection"
+      }
+    ],
+    "scripts": [
+      "scripts/release-tracker.py",
+      "scripts/security-audit.sh",
+      "scripts/channel-health.sh"
+    ]
+  },
+  "install": {
+    "script": "openclaw-install.sh"
+  }
+}
